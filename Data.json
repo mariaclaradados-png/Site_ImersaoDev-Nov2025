@@ -1,0 +1,69 @@
+
+
+[
+{
+    "nome": "Aristóteles e Dante descobrem os segredos do universo",
+    "ano" : 2012,
+    "descricao": "Dois adolescentes se descobrindo juntos.", 
+    "Link" : "https://www.amazon.com.br/Arist%C3%B3teles-Dante-descobrem-segredos-universo/dp/8565765350",
+    "imagem": "https://m.media-amazon.com/images/I/8124LpM-1ML._AC_UF1000,1000_QL80_.jpg"
+
+},
+
+{
+    "nome": "1984",
+    "ano" : 1949, 
+    "descricao": "Uma distopia sombria sobre um regime totalitário que controla todos os aspectos da vida humana.",
+    "Link" : "https://www.amazon.com.br/1984-George-Orwell/dp/8535914846",
+    "imagem": "https://m.media-amazon.com/images/I/819js3EQwbL._AC_UF1000,1000_QL80_.jpg"
+},
+
+{
+    "nome": "As Vantagens de Ser Invisível",
+    "ano" : 1999,
+    "descricao": "Um jovem introvertido narra sua vida através de cartas, abordando temas como amizade, amor e saúde mental no ensino médio.",
+    "Link" : "https://www.amazon.com.br/vantagens-ser-invis%C3%ADvel-Stephen-Chbosky/dp/8579801325",
+    "imagem": "https://m.media-amazon.com/images/I/71p2631fA0L._AC_UF1000,1000_QL80_.jpg"
+},
+
+{
+    "nome": "O Retrato de Dorian Gray",
+    "ano" : 1890,
+    "descricao": "Um jovem aristocrata mantém sua juventude enquanto um retrato seu envelhece e reflete a decadência de sua alma.",
+    "Link" : "https://www.amazon.com.br/retrato-Dorian-Gray-Oscar-Wilde/dp/8544000336",
+    "imagem": "https://m.media-amazon.com/images/I/81-iN4v24jL._AC_UF1000,1000_QL80_.jpg"
+},
+
+{
+    "nome": "All for the Game (A Toca do Corvo)",
+    "ano" : 2013,
+    "descricao": "Um jovem em fuga se junta a um time disfuncional de um esporte violento, precisando aprender a confiar em seus colegas para sobreviver.",
+    "Link" : "https://www.amazon.com.br/Toca-do-Corvo-Nora-Sakavic/dp/8554124953",
+    "imagem": "https://m.media-amazon.com/images/I/71yJLhQv8KL._AC_UF1000,1000_QL80_.jpg"
+},
+
+{
+    "nome": "O Nome do Vento",
+    "ano" : 2007,
+    "descricao": "A história de Kvothe, um aventureiro e músico famoso, que conta sua vida a um cronista. É o primeiro livro da série 'A Crônica do Matador do Rei'.",
+    "Link" : "https://www.amazon.com.br/nome-vento-Cr%C3%B4nica-Matador-Rei/dp/8599296493",
+    "imagem": "https://m.media-amazon.com/images/I/91+N2j2e5OL._AC_UF1000,1000_QL80_.jpg"
+},
+
+{
+    "nome": "Estilhaça-me",
+    "ano" : 2011,
+    "descricao": "Juliette tem um toque letal e foi mantida em cativeiro por um governo tirânico que quer usá-la como arma.",
+    "Link" : "https://www.amazon.com.br/Estilha%C3%A7a-me-Tahereh-Mafi/dp/8580410050",
+    "imagem": "https://m.media-amazon.com/images/I/81-aWlz1sJL._AC_UF1000,1000_QL80_.jpg"
+},
+
+{
+    "nome": "Me Chame Pelo Seu Nome",
+    "ano" : 2007,
+    "descricao": "Um romance de verão entre Elio, um adolescente de 17 anos, e Oliver, um acadêmico americano que está hospedado na casa de sua família na Itália.",
+    "Link" : "https://www.amazon.com.br/Me-chame-pelo-seu-nome/dp/855100231X",
+    "imagem": "https://m.media-amazon.com/images/I/61r-p2p6PXL._AC_UF1000,1000_QL80_.jpg"
+}
+
+]
